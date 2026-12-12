@@ -1,54 +1,37 @@
-<!-- Markdown -->
+# Hi, I'm Saurabh 👋
 
-<div align="center">
-<img hight="150" width="350" alt="GIF" align="center" src="https://github.com/de-saurabh/de-saurabh/blob/main/assets/hello.gif">
-</div>
+Software engineer working mostly in **TypeScript and Node.js**, with a backend and security background. I build APIs, data-heavy web apps and developer tooling.
 
-</br>
-</br>
+Currently a Software Engineer III at **Storable**.
 
-![](https://komarev.com/ghpvc/?username=de-saurabh&style=flat-square)
+## Featured projects
 
-### - Work history :
-- ✨ As a software engineer iii at Storable
-- ✨ As a backend lead for an awesome EdTech company known as Surreal Technologies (Nov 2019 - Jan 2025)
-- ✨ As a cyber security consultant for PwC India (Jan 2019 - Oct 2019)
-- ✨ As a automation engineer intern for Oracle (Jul 2018 - Jan 2019)
+| Project | What it is |
+| ------- | ---------- |
+| [**hangar**](https://github.com/de-saurabh/hangar) | Local dashboard for Claude Code |
+| [**tidewatch**](https://github.com/de-saurabh/tidewatch) | Bulk Lighthouse runner that records and grades machine conditions, with reports and baseline-ready CSVs |
+| [**leadgen**](https://github.com/de-saurabh/leadgen) | Form-to-WhatsApp lead qualification and booking platform for small businesses |
+| [**teachmatch**](https://github.com/de-saurabh/teachmatch) | Verified hiring marketplace for Indian schools and teachers, with web and swipe-based mobile apps |
 
-### - Education :
-- ✨ M.Tech in Cyber Security from Amrita Vishwa Vidyapeetham (2017-2019)
-- ✨ B.Tech in Computer Science and Engineering from The Assam Kaziranga University (2012 - 2016)
+## Tech
 
-### - Skills :
-- ✨ JavaScript
-- ✨ TypeScript
-- ✨ PostgresSQL
-- ✨ TypeORM
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-### - Learning :
-- ✨ RUST
-- ✨ GoLang
+Also working with: Express, Koa, TypeORM, Drizzle, Vite, Ant Design. Learning Rust and Go.
 
-</br>
+## Experience
 
+- **Storable**: Software Engineer III
+- **Surreal Technologies** (EdTech): Backend Lead, Nov 2019 to Jan 2025
+- **PwC India**: Cyber Security Consultant, Jan 2019 to Oct 2019
+- **Oracle**: Automation Engineer Intern, Jul 2018 to Jan 2019
 
-![Jokes Card](https://readme-jokes.vercel.app/api)<br/><br/>
-<div align="center">
-  <img hight="150" width="350" alt="GIF" align="center" src="https://github.com/de-saurabh/de-saurabh/blob/main/assets/john-cena-super-saiyan.gif"></br>
-</br>
-  <img hight="150" width="350" alt="GIF" align="center" src="https://github.com/de-saurabh/de-saurabh/blob/main/assets/im-out-bye.gif">
-</div>
-<!--
-**de-saurabh/de-saurabh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Education
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- M.Tech, Cyber Security: Amrita Vishwa Vidyapeetham (2017 to 2019)
+- B.Tech, Computer Science and Engineering: Kaziranga University, Assam (2012 to 2016)
