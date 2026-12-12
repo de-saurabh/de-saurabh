@@ -22,7 +22,7 @@ I work with Claude Code every day, often running several agent sessions in paral
 - **Tooling for agents:** [hangar](https://github.com/de-saurabh/hangar) is a local dashboard that shows live Claude Code sessions, cost, config and CLAUDE.md files across all my repos
 - **LLM-backed services:** [open-ai-q-and-a](https://github.com/de-saurabh/open-ai-q-and-a) is a REST API that stores and serves OpenAI-generated answers behind JWT auth
 - **Agent-ready codebases:** projects like [teachmatch](https://github.com/de-saurabh/teachmatch) and hangar ship project instructions and conventions so agents work within the architecture
-- **Currently learning:** retrieval-augmented generation (RAG), by building a local-first tool for it
+- **Learning in public:** [folderrag](https://github.com/de-saurabh/folderrag) is a local-first RAG builder where every pipeline stage (parsing, chunking, embeddings, retrieval) is a plugin, running on Ollama so it needs no API key. Early stage, built milestone by milestone, with a retrieval eval harness planned
 
 ## Tech
 
