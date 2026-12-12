@@ -4,6 +4,8 @@ Software engineer working mostly in **TypeScript and Node.js**, with a backend a
 
 Currently a Software Engineer III at **Storable**.
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saurabh-choudhury-23407aa7/)
+
 ## Featured projects
 
 | Project | What it is |
