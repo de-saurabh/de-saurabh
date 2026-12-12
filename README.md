@@ -1,6 +1,6 @@
 # Hi, I'm Saurabh 👋
 
-Software engineer working mostly in **TypeScript and Node.js**, with a backend and security background. I build APIs, data-heavy web apps and developer tooling.
+Software engineer working mostly in **TypeScript and Node.js**, with a backend and security background. I build APIs, data-heavy web apps and developer tooling, and I use AI agents across the whole development workflow.
 
 Currently a Software Engineer III at **Storable**.
 
@@ -15,6 +15,15 @@ Currently a Software Engineer III at **Storable**.
 | [**leadgen**](https://github.com/de-saurabh/leadgen) | Form-to-WhatsApp lead qualification and booking platform for small businesses |
 | [**teachmatch**](https://github.com/de-saurabh/teachmatch) | Verified hiring marketplace for Indian schools and teachers, with web and swipe-based mobile apps |
 
+## Building with AI
+
+I work with Claude Code every day, often running several agent sessions in parallel, and I treat the setup around the agent (instructions, skills, hooks, permissions, tests) as part of the engineering.
+
+- **Tooling for agents:** [hangar](https://github.com/de-saurabh/hangar) is a local dashboard that shows live Claude Code sessions, cost, config and CLAUDE.md files across all my repos
+- **LLM-backed services:** [open-ai-q-and-a](https://github.com/de-saurabh/open-ai-q-and-a) is a REST API that stores and serves OpenAI-generated answers behind JWT auth
+- **Agent-ready codebases:** projects like [teachmatch](https://github.com/de-saurabh/teachmatch) and hangar ship project instructions and conventions so agents work within the architecture
+- **Currently learning:** retrieval-augmented generation (RAG), by building a local-first tool for it
+
 ## Tech
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
@@ -23,8 +32,10 @@ Currently a Software Engineer III at **Storable**.
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![OpenAI API](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white)
 
-Also working with: Express, Koa, TypeORM, Drizzle, Vite, Ant Design. Learning Rust and Go.
+Also working with: Express, Koa, TypeORM, Drizzle, Vite, Ant Design. Learning Rust, Go and RAG.
 
 ## Experience
 
